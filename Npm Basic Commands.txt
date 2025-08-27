@@ -1,0 +1,17 @@
+# Check npm version
+npm -v
+
+# Initialize a project (creates package.json)
+npm init -y
+
+# Install a package (locally)
+npm install react
+
+# Install globally
+npm install -g nodemon
+
+# Remove a package
+npm uninstall react
+
+# Update all packages
+npm update
